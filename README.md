@@ -144,7 +144,3 @@ git clone https://github.com/zyqAbner/Minecraft-like-skill.git
 ## 模型限制
 
 本技能**仅允许使用图像生成模型**。严禁编写 Python 脚本（PIL / Pillow / OpenCV / NumPy 等）来绘制或拼接图片。
-
-## License
-
-MIT
