@@ -4,50 +4,23 @@
 
 ## 效果展示
 
-### 横图示例（上下布局：原图 ↑ / Minecraft ↓）
-
-| 原图 | Minecraft 重建 |
-|------|---------------|
-| ![示例1-原图](examples/example1.png) | 原图位于上方 |
-| ![示例3-原图](examples/example3.png) | 原图位于上方 |
-
-### 竖图示例（左右布局：原图 ← / Minecraft →）
-
-| 原图 | Minecraft 重建 |
-|------|---------------|
-| ![示例6-原图](examples/example6.png) | 原图位于左侧 |
-| ![示例7-原图](examples/example7.png) | 原图位于左侧 |
-
-### 更多示例
-
-以下为 Minecraft 重建效果的对比展示：
-
 ![示例1](examples/example1.png)
-*人物肖像 → Minecraft Steve/Alex 玩家模型*
 
 ![示例2](examples/eample2.png)
-*动物 → Minecraft 生物模型*
 
 ![示例3](examples/example3.png)
-*建筑场景 → Minecraft 方块建筑*
 
 ![示例4](examples/example4.png)
-*风景 → Minecraft 方块世界*
 
 ![示例5](examples/example5.png)
-*混合场景重建*
 
 ![示例6](examples/example6.png)
-*竖图布局（左右排列）*
 
 ![示例7](examples/example7.png)
-*竖图布局（左右排列）*
 
 ![示例8](examples/example8.png)
-*横图布局（上下排列）*
 
 ![示例9](examples/example9.png)
-*横图布局（上下排列）*
 
 ## 核心特性
 
